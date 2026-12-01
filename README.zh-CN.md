@@ -4,6 +4,8 @@
 
 <h1 align="center">Token Visualizer</h1>
 
+<p align="center"><a href="https://token-visualizer.pages.dev"><b>官网</b></a> · <a href="https://github.com/ELjagi623/token-visualizer/releases/latest"><b>下载</b></a></p>
+
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b></p>
 
 纯本地运行的 Claude Code token 用量可视化：读取 `~/.claude/projects` 下的会话记录（JSONL），按项目统计 token，展示总量、时间曲线、模型 / 工具 / 缓存 / 会话分析，并按官方 API 单价折算"等价 API 成本"、对比订阅费算回本。
