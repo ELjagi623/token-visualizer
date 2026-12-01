@@ -4,7 +4,7 @@
 
 <h1 align="center">Token Visualizer</h1>
 
-<p align="center"><a href="https://token-visualizer.pages.dev"><b>官网</b></a> · <a href="https://github.com/ELjagi623/token-visualizer/releases/latest"><b>下载</b></a></p>
+<p align="center"><a href="https://token-visualizer.eljagi.com"><b>官网</b></a> · <a href="https://github.com/ELjagi623/token-visualizer/releases/latest"><b>下载</b></a></p>
 
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b></p>
 

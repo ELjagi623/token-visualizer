@@ -8,7 +8,7 @@
   A local, read-only dashboard for your Claude Code token usage and estimated API cost.
 </p>
 
-<p align="center"><a href="https://token-visualizer.pages.dev"><b>Website</b></a> · <a href="https://github.com/ELjagi623/token-visualizer/releases/latest"><b>Download</b></a></p>
+<p align="center"><a href="https://token-visualizer.eljagi.com"><b>Website</b></a> · <a href="https://github.com/ELjagi623/token-visualizer/releases/latest"><b>Download</b></a></p>
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
